@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32616.157
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "WEB_PRINT", "WEB_PRINT\WEB_PRINT.pyproj", "{DDB1E5B3-8A3E-43D8-B558-D66114C76F1E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDB1E5B3-8A3E-43D8-B558-D66114C76F1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDB1E5B3-8A3E-43D8-B558-D66114C76F1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDB1E5B3-8A3E-43D8-B558-D66114C76F1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDB1E5B3-8A3E-43D8-B558-D66114C76F1E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA18C07E-7C03-4C06-AD3F-BC706835B49E}
+	EndGlobalSection
+EndGlobal
